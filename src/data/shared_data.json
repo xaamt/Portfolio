@@ -1,0 +1,143 @@
+{
+  "basic_info": {
+    "name": "Peyman.Pro",
+    "titles": [
+      "Development Team Lead",
+      "Principal Software Engineer",
+      "Senior Full-stack Developer",
+      "Senior Back-end Developer",
+      "Front-end Developer",
+      "Technical Architect"
+    ],
+    "social": [
+      {
+        "name": "Github",
+        "url": "https://github.com/xaamt",
+        "class": "github-plain"
+      },
+      {
+        "name": "Linkedin",
+        "url": "https://www.linkedin.com/in/xaamt",
+        "class": "linkedin-plain"
+      },
+      {
+        "name": "StackOverflow",
+        "url": "https://stackoverflow.com/users/10404704/xamt",
+        "class": "stackoverflow-plain"
+      },
+      {
+        "name": "Resume",
+        "url": "download/karim_peyman_resume_en.pdf",
+        "class": "pdf-solid"
+      },
+      {
+        "name": "GMail",
+        "url": "mailto:xamt.pro@gmail.com",
+        "class": "gmail-plain"
+      },
+      {
+        "name": "Call",
+        "url": "tel:+989303003373",
+        "class": "phone-plain"
+      },
+      {
+        "name": "Telegram",
+        "url": "https://t.me/xaamt",
+        "class": "telegram-plain"
+      }
+    ]
+  },
+  "skills": [
+    {
+      "name": ".Net Core",
+      "class": "dotnetcore-plain",
+      "level": "95",
+      "description": "ASP.NET Core is a high-performance, cross-platform, open-source framework for building modern web applications, APIs, and distributed services.",
+      "url": "https://dotnet.microsoft.com/en-us/apps/aspnet"
+    },
+    {
+      "name": ".Net",
+      "class": "dotnet-plain",
+      "level": "80",
+      "description": ".NET is a free, open-source, cross-platform development platform for building modern applications, cloud services, and enterprise software.",
+      "url": "https://dotnet.microsoft.com/"
+    },
+    {
+      "name": "C#",
+      "class": "csharp-plain",
+      "level": "65",
+      "description": "C# is a modern, object-oriented, strongly typed programming language designed for building scalable applications across web, desktop, cloud, and enterprise environments.",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/"
+    },
+    {
+      "name": "SQL Server",
+      "class": "microsoftsqlserver-plain",
+      "level": "60",
+      "description": "Microsoft SQL Server is a relational database management system designed for enterprise data storage, transaction processing, analytics, and high-performance data management.",
+      "url": "https://www.microsoft.com/en-us/sql-server"
+    },
+    {
+      "name": "Oracle",
+      "class": "oracle-plain",
+      "level": "95",
+      "description": "Oracle Database is an enterprise-grade relational database management system known for its scalability, reliability, advanced transaction processing, and high availability.",
+      "url": "https://www.oracle.com/database/"
+    },
+    {
+      "name": "Docker",
+      "class": "docker-plain",
+      "level": "60",
+      "description": "Docker is a containerization platform that enables developers to build, package, deploy, and run applications consistently across different environments.",
+      "url": "https://www.docker.com/"
+    },
+    {
+      "name": "Kafka",
+      "class": "kafka-plain",
+      "level": "90",
+      "description": "Apache Kafka is an open-source distributed event streaming platform used by thousands of companies for high-performance data pipelines, streaming analytics, data integration, and mission-critical applications.",
+      "url": "https://kafka.apache.org/"
+    },
+    {
+      "name": "RabbitMQ",
+      "class": "rabbitmq-plain",
+      "level": "75",
+      "description": "RabbitMQ is an open-source message broker that enables reliable asynchronous communication between distributed services using message queues and messaging protocols.",
+      "url": "https://www.rabbitmq.com/"
+    },
+    {
+      "name": "JavaScript",
+      "class": "javascript-plain",
+      "level": "70",
+      "description": "JavaScript is a versatile programming language used to build interactive web applications, dynamic user interfaces, and server-side applications.",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript"
+    },
+    {
+      "name": "React",
+      "class": "react-plain",
+      "level": "80",
+      "description": "React is a declarative, component-based JavaScript library for building dynamic, reusable, and interactive user interfaces.",
+      "url": "https://react.dev/"
+    },
+    {
+      "name": "ELK Stack",
+      "class": "elasticsearch-plain",
+      "level": "85",
+      "description": "The ELK Stack (Elasticsearch, Logstash, and Kibana) is a collection of tools for centralized log management, data ingestion, search, monitoring, and real-time data visualization.",
+      "url": "https://www.elastic.co/elastic-stack"
+    },
+    {
+      "name": "Illustrator",
+      "class": "illustrator-plain",
+      "level": "60",
+      "description": "Adobe Illustrator is a vector graphics editor used to create scalable illustrations, logos, icons, typography, and professional graphic designs.",
+      "url": "https://www.adobe.com/products/illustrator.html"
+    },
+    {
+      "name": "Photoshop",
+      "class": "photoshop-plain",
+      "level": "60",
+      "description": "Adobe Photoshop is a professional image editing and graphic design application used for photo manipulation, digital artwork, image compositing, and visual content creation.",
+      "url": "https://www.adobe.com/products/photoshop.html"
+    }
+  ]
+}

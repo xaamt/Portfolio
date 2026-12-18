@@ -1,0 +1,73 @@
+body[data-theme="light"] {
+    --color-code-text: #444;
+    --color-code-background: #F1F1F1;
+    --color-code-border: #E1E1E1;
+
+    --color-header-sun: #fff79e;
+    --color-header-moon: #913500;
+    --color-header-background: #E9D5A1;
+    --color-header-title: #353239;
+    --color-title-styles: #353239;
+    --color-header-icon: #353239;
+
+    --color-project-date-border: #696969;
+    --color-project-date-background: #696969;
+    --color-project-date-text: white;
+    --color-skills-tile-background: rgba(248, 245, 244, 0.05);
+    --color-language-background: #E9D5A1;
+
+    --color-slider-image-border: #D7CAAA;
+    --color-slider-tab: #D7CAAA;
+    --color-slider-loader: #AE944F;
+    --color-slider-arrow: #6a6a6a;
+    --color-slider-bullet: #D7CAAA;
+    --color-slider-bullet-active: #D7CAAA;
+    --color-slider-content: #D7CAAA;
+
+    --color-about-background: #fff;
+    --color-about-title: black;
+    --color-about-title-highlight: black;
+    --color-photo-card-background: #ffffff;
+    --color-photo-caption: #333;
+    --color-about-card-background: #ffffff;
+    --color-about-card-text: #333;
+    --color-project-title: black;
+    --color-link: black;
+    --color-muted-link: gray;
+    --color-preview-background: #ebeaf5;
+
+    --color-resume-background: #EFE1BD;
+    --color-main-badge-background: #AE944F;
+    --color-main-badge-text: white;
+    --color-secondary-text: gray;
+    --color-experience-badge-background: #F9F5E9;
+    --color-experience-badge-text: rgb(95, 95, 95);
+    --color-read-more-text: #6e5e34;
+    --color-read-more-background: #F9F5E9;
+    --color-modal-background: white;
+    --color-modal-text: #333;
+    --color-close-icon: black;
+
+    --color-skill-track: #ccc;
+    --color-skill-label: #313131;
+    --color-skill-fill: #313131;
+    --color-timeline-date: #333;
+    --color-timeline-date-mobile: black;
+    --color-timeline-icon-background: #fff;
+
+    --color-portfolio-background: #EFE1BD;
+    --color-portfolio-overlay: rgba(51, 51, 51, 0.9);
+    --color-portfolio-section-title: #fff;
+    --color-resume-section-title: #fff;
+    --color-section-title: #fff;
+    --color-skill-icon: white;
+    --color-dark-section-background: #1F1F1F;
+    --color-footer-background: #1F1F1F;
+    --color-footer-text: white;
+    --color-footer-link: #fff;
+    --color-footer-link-hover: #aaaaaa;
+    --color-loader-dot: #555;
+    --color-loader-text: black;
+    --color-project-arrow: rgba(0, 0, 0, 0.3);
+    --color-project-arrow-hover: rgba(0, 0, 0, 0.5);
+}

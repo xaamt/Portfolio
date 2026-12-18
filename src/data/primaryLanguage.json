@@ -1,0 +1,533 @@
+{
+  "section_name": {
+    "header": null,
+    "about": "About me",
+    "projects": "Projects",
+    "skills": "Skills",
+    "experience": "Experience"
+  },
+  "basic_info": {
+    "header": "Hello, I'm Peyman.",
+    "image": "about/myProfile.jpg",
+    "description": "I’m a **Full-Stack Software Engineer** with over **15 years of experience** designing, developing, and deploying software products and enterprise applications. Throughout my career, I’ve worked across various domains, including **banking, fintech, and data-intensive platforms**, building complex, scalable, and high-traffic systems.\n\n---\n\nI hold a **Bachelor’s degree and a Master’s degree in Software Engineering**, with a primary focus on **backend engineering and software architecture**. I have extensive experience with the Microsoft ecosystem, particularly `C-Sharp` and `Microsoft SQL Server`. I also work with `React.js` and modern **frontend technologies**, allowing me to contribute across the entire application stack.\n\nThroughout my professional career, I’ve had the opportunity to work with major banking institutions, including **Bank Saderat, Bank Mellat, Bank Iran Zamin, and Export Development Bank of Iran**. I’ve also contributed to designing and implementing **distributed architectures and high-traffic systems**, as well as solutions that demand high levels of **security, reliability, and scalability**.\n\nMy areas of expertise include **designing and developing backend frameworks, establishing project standards, streamlining development processes, and optimizing software performance**. I also have experience **leading backend development teams** and contributing to technical decision-making.\n\nI believe in **pragmatic software engineering, clean architecture, test-driven development (TDD), and continuous improvement**. I value engineering solutions that balance software quality with **performance, security, maintainability, and user experience**.\n\n---\n\nFor me, software engineering goes beyond writing code. From **requirements analysis and architecture design to implementation, deployment, and maintenance**, I enjoy building reliable, maintainable, and scalable products that address real business needs.",
+    "downloadTitle": "Download Resume",
+    "url": "download/karim_peyman_resume_en.pdf"
+  },
+  "advance_info": {
+    "header": "XAMT.Pro is my brand",
+    "image": "about/xamtProfile.jpg",
+    "description": "Since the beginning of my professional journey in digital art and design, I have been building and developing my personal brand, **XAMT**.\n\nThe full name of the brand is **XAMT Professionals** or **XAMT.Pro**. The name XAMT is formed by reversing the initials of the phrase \"Talent, Might & Art at maX\"\n\nYou may have come across some of my work under this logo or brand name on platforms such as **Dribbble** and **Behance**. My older websites and social media profiles are also associated with the same identity."
+  },
+  "projects": [
+    {
+      "title": "Advertizer",
+      "startDate": "2023 in Gapfilm",
+      "description": "The **Advertizer Platform** was designed and developed to manage and deliver advertisements alongside Gapfilm's content. It follows industry standards and integrates with various advertising and streaming technologies, including **Nimble Streaming**, VAST-based services such as **Yektanet Adivery**, and video players such as **Max Player** and **Video.js**.\n\nThe platform supports multiple ad formats, including **Pre-roll**, **Mid-roll**, and **Post-roll** advertisements. Each advertisement can also define its own set of actions, allowing users to be redirected to different sections of the platform based on the configured interaction.\n\nTo address complex marketing requirements, the platform implements a multi-stage ad filtering and targeting mechanism. Advertisement delivery is managed according to various criteria, including:\n\n- User age and subscription status\n- User client platform and device type\n- Content type\n- Business-to-Business (B2B) agreements\n- Marketing campaigns\n- System, custom, and journey tags\n\nThe platform manages advertisement delivery at every stage, tracks the success of individual stages, and provides detailed reporting and analytics.\n\nTo enable advanced user targeting and personalized advertising, the Advertizer Platform is deeply integrated with **Interact**, an external Marketing Automation platform. This integration allows the system to manage and optimize ad delivery based on user behavior and targeting criteria.\n\nThe system consists of two main components:\n\n- **Management Panel:** A web-based application built with **ASP.NET Core (.NET)** and **React.js**, providing administrative capabilities for managing advertisements, campaigns, targeting rules, and reports.\n- **Ad Delivery Service:** A backend-to-backend service responsible for communicating with Gapfilm's core platform and handling advertisement delivery requests.\n\nThe platform uses **Microsoft SQL Server** for persistent data storage. However, due to its high throughput requirements and significant requests-per-second (RPS) volume, all runtime operations are performed **in memory** to ensure high performance, low latency, and efficient request processing.",
+      "images": [
+        "images/projects/advertizer/cover.jpg",
+        "images/projects/advertizer/p1.jpg",
+        "images/projects/advertizer/p2.jpg",
+        "images/projects/advertizer/p3.jpg",
+        "images/projects/advertizer/p4.jpg",
+        "images/projects/advertizer/p5.jpg",
+        "images/projects/advertizer/p6.jpg",
+        "images/projects/advertizer/p7.jpg"
+      ],
+      "url": "",
+      "technologies": [
+        {
+          "name": "ASP.NET Core (C#)",
+          "class": "dotnetcore-plain"
+        },
+        {
+          "name": "MS SQL Server",
+          "class": "microsoftsqlserver-plain"
+        },
+        {
+          "name": "ELK Stack",
+          "class": "elasticsearch-plain"
+        },
+        {
+          "name": "React.js",
+          "class": "react-plain"
+        },
+        {
+          "name": "Vite",
+          "class": "vite-plain"
+        },
+        {
+          "name": "Bootstrap",
+          "class": "bootstrap-plain"
+        }
+      ]
+    },
+    {
+      "title": "Message Scheduler",
+      "startDate": "2024 in Gapfilm",
+      "description": "The **Background Job Service** was initially designed and developed to execute and manage system-level asynchronous, long-running jobs. Over time, its responsibilities expanded to include scheduled tasks, such as daily notifications and other automated operations.\n\nThe system consists of two main components:\n\n- **Management Panel:** A web-based application built with **ASP.NET Core (.NET)** and **React.js**, providing administrative capabilities for managing and monitoring background jobs.\n- **Background Processing Service:** A backend-to-backend service that uses the **Hangfire** library to schedule, execute, and manage long-running system jobs.\n\nThe service has also evolved into a gateway that pre-processes outgoing messages before they are added to the queue. Given Gapfilm's microservice architecture, it handles a high volume of inter-service API calls and coordinates asynchronous communication between services.\n\nIn its latest development phase, **bulk push notification delivery** was added to the platform. Notifications are prepared and scheduled in advance, then published to **Kafka** in large batches at their designated delivery times for downstream processing and distribution.\n\nThe service is now responsible for handling asynchronous data updates and integrations with external systems, serving as centralized infrastructure for background processing, scheduled tasks, and asynchronous operations across Gapfilm's ecosystem.",
+      "images": [
+        "images/projects/messagescheduler/cover.jpg",
+        "images/projects/messagescheduler/p1.jpg",
+        "images/projects/messagescheduler/p2.jpg",
+        "images/projects/messagescheduler/p3.jpg",
+        "images/projects/messagescheduler/p4.jpg",
+        "images/projects/messagescheduler/p5.jpg"
+      ],
+      "url": "",
+      "technologies": [
+        {
+          "name": "ASP.NET Core (C#)",
+          "class": "dotnetcore-plain"
+        },
+        {
+          "name": "Apache Kafka",
+          "class": "kafka-plain"
+        },
+        {
+          "name": "MS SQL Server",
+          "class": "microsoftsqlserver-plain"
+        },
+        {
+          "name": "ELK Stack",
+          "class": "elasticsearch-plain"
+        },
+        {
+          "name": "Hangfire",
+          "class": "hangfire-plain"
+        },
+        {
+          "name": "React.js",
+          "class": "react-plain"
+        },
+        {
+          "name": "Redux",
+          "class": "redux-plain"
+        }
+      ]
+    },
+    {
+      "title": "Message Broker",
+      "startDate": "2025 in Gapfilm",
+      "description": "The **Kafka Message Broker** was designed and developed to consume Kafka messages, log message delivery and processing activities, and requeue messages that require multi-stage processing.\n\nThe system processes Kafka topics using different consumption patterns based on message throughput, message priority, and service requirements. These patterns include:\n\n- **Multicasting:** Distributing messages to multiple consumers.\n- **Single Consume and Commit:** Processing messages individually and committing offsets after consumption.\n- **Multi Consume and Store Offset:** Consuming messages in batches and managing offset storage separately from the commit process.\n\nThe service also supports **message requeuing**, allowing messages to be processed again when necessary, particularly in multi-stage processing workflows.\n\nThe software was designed with **Scale-Out deployment** in mind, enabling horizontal scalability across multiple instances. Its architecture and data persistence operations are optimized to handle high message volumes and large-scale data ingestion efficiently.\n\nAdditionally, the service includes multiple **Health Check** mechanisms and dedicated **Heartbeat services** to monitor operational status and service availability. It also supports long-running processing tasks, ensuring the reliable execution of resource-intensive operations.",
+      "images": [
+        "images/projects/messagebroker/cover.jpg",
+        "images/projects/messagebroker/p1.jpg",
+        "images/projects/messagebroker/p2.jpg",
+        "images/projects/messagebroker/p3.jpg"
+      ],
+      "url": "",
+      "technologies": [
+        {
+          "name": "ASP.NET Core (C#)",
+          "class": "dotnetcore-plain"
+        },
+        {
+          "name": "Apache Kafka",
+          "class": "kafka-plain"
+        },
+        {
+          "name": "MS SQL Server",
+          "class": "microsoftsqlserver-plain"
+        },
+        {
+          "name": "ELK Stack",
+          "class": "elasticsearch-plain"
+        },
+        {
+          "name": "Firebase",
+          "class": "firebase-plain"
+        },
+        {
+          "name": "Dapper",
+          "class": "dapper-plain"
+        }
+      ]
+    },
+    {
+      "title": "Debit Payment",
+      "startDate": "2024 in Gapfilm",
+      "description": "With the growing adoption of **Buy Now, Pay Later (BNPL)** services and the introduction of credit-based subscription packages on Gapfilm, a dedicated system was designed and developed to manage **three-party credit agreements** between Gapfilm, the acquiring bank, and **Faraboom**, the service provider.\n\nThe system manages the entire credit subscription lifecycle, including:\n\n- Agreement creation, activation, and cancellation.\n- User account debit operations.\n- Subscription package registration and synchronization with Gapfilm's core platform.\n- Automated notifications before and after account debits.\n- Financial and operational reporting.\n\nGiven the sensitive nature of customers' financial data, particular attention has been paid to the **confidentiality and security of banking information**, ensuring that users' financial information remains protected throughout the process.\n\nBeyond its core functionality, the system incorporates a specialized strategy based on analyzing users' financial behavior to maximize the likelihood of successful account debits and subscription package allocation. This approach improves the chances of maintaining active credit agreements and minimizes cancellations caused by insufficient account balances.\n\nThe platform currently supports credit agreement registration and management with **12 major banks across the country**.",
+      "images": [
+        "images/projects/debitpayment/cover.jpg",
+        "images/projects/debitpayment/p1.jpg",
+        "images/projects/debitpayment/p2.jpg",
+        "images/projects/debitpayment/p3.jpg"
+      ],
+      "url": "",
+      "technologies": [
+        {
+          "name": "ASP.NET Core (C#)",
+          "class": "dotnetcore-plain"
+        },
+        {
+          "name": "Apache Kafka",
+          "class": "kafka-plain"
+        },
+        {
+          "name": "MS SQL Server",
+          "class": "microsoftsqlserver-plain"
+        },
+        {
+          "name": "ELK Stack",
+          "class": "elasticsearch-plain"
+        },
+        {
+          "name": "Hangfire",
+          "class": "hangfire-plain"
+        }
+      ]
+    },
+    {
+      "title": "Monitoring System",
+      "startDate": "2026 in Gapfilm",
+      "description": "The story behind this dashboard is quite interesting. Gapfilm operates a large number of microservices that work together as an integrated ecosystem to deliver its core services. A failure or malfunction in any internal or external service can potentially disrupt the entire platform. Therefore, **real-time system monitoring and visibility into node health** are critical to maintaining overall service availability and reliability.\n\nThis dashboard was designed to provide a unified monitoring interface for all services and continuously check the health of each node. Initially, it was developed entirely with **React.js**. However, due to **CORS restrictions**, we eventually introduced a lightweight backend to handle cross-origin requests.\n\nThe entire system was built in just **one day using AI-assisted development**.\n\nFor each application, the dashboard performs a sequence of checks: it first verifies service availability, then retrieves the deployed version number, and finally calls the corresponding health-check endpoint. Based on the results, it dynamically displays an appropriate **status badge**, providing an at-a-glance overview of each service's operational health.",
+      "images": [
+        "images/projects/monitoringsystem/cover.jpg",
+        "images/projects/monitoringsystem/p1.jpg",
+        "images/projects/monitoringsystem/p2.jpg",
+        "images/projects/monitoringsystem/p3.jpg"
+      ],
+      "url": "",
+      "technologies": [
+        {
+          "name": "ASP.NET Core (C#)",
+          "class": "dotnetcore-plain"
+        },
+        {
+          "name": "React.js",
+          "class": "react-plain"
+        },
+        {
+          "name": "Vite",
+          "class": "vite-plain"
+        },
+        {
+          "name": "Bootstrap",
+          "class": "bootstrap-plain"
+        }
+      ]
+    },
+    {
+      "title": "A&A System (SSO)",
+      "startDate": "2022 in Arman",
+      "description": "The **Unified Authentication and Access Control System** was designed to provide centralized authentication and authorization for users across organizational applications through a **Single Sign-On (SSO)** mechanism. With this solution, users can log in once and seamlessly access other integrated systems based on their assigned permissions, without having to authenticate repeatedly.\n\nThe platform also provides a dedicated authentication mechanism for **Backend-to-Backend (B2B) communication**, enabling secure authentication between applications and services without requiring direct user interaction.\n\nThe implemented security architecture follows a **Microservices with Gateway** model, consisting of multiple security layers:\n\n- **Security Token Service (STS):** Responsible for initial credential validation and token issuance.\n- **API Gateway:** Handles authentication, authorization, and access control for incoming requests.\n- **Source Application Security Layer:** Provides an additional layer of authentication and validation within target applications.\n\n### Key Features and Security Capabilities\n\n1. **Flexible Access Control:** Supports three authorization models:\n   - Application–User\n   - Application–Role–User\n   - Application–Role–Operation–User\n2. **Enterprise-Grade Security:** Implements comprehensive modern security measures alongside specific banking industry requirements.\n3. **Encrypted Authentication:** Supports flat, encrypted authentication mechanisms for both users and applications.\n4. **Multiple Authentication Providers:** Supports both static authentication and **Active Directory** integration.\n5. **Automated Permission Discovery:** Provides tools to automatically generate and retrieve access control lists from integrated applications.\n6. **Standards-Based JWT Authentication:** Uses **JSON Web Tokens (JWT)** in accordance with the IETF standard **RFC 7519 (May 2015)**.",
+      "images": [
+        "images/projects/usermanagement/cover.jpg",
+        "images/projects/usermanagement/p1.jpg",
+        "images/projects/usermanagement/p2.jpg",
+        "images/projects/usermanagement/p3.jpg",
+        "images/projects/usermanagement/p4.jpg"
+      ],
+      "url": "https://armanitco.ir/",
+      "technologies": [
+        {
+          "name": "ASP.NET Core (C#)",
+          "class": "dotnetcore-plain"
+        },
+        {
+          "name": "Oracle Database 19c",
+          "class": "oracle-plain"
+        },
+        {
+          "name": "Ocelot Api Gateway",
+          "class": "code-plain"
+        },
+        {
+          "name": "Consul Service Discovery",
+          "class": "code-plain"
+        },
+        {
+          "name": "JWT Standards",
+          "class": "jwt-plain"
+        }
+      ]
+    },
+    {
+      "title": "Organizing Contract",
+      "startDate": "2023 in Arman",
+      "description": "The **Banking Contract Management System** was designed and developed to automate banking contract management processes and provide a flexible platform for designing, configuring, and completing forms for various types of banking and credit facility agreements.\n\nAt its core, the system is built around a **Dynamic Form Builder**, which allows administrators to define form structures, required parameters, and integrations with external data services without requiring changes to the application's underlying code or structure.\n\n### Contract Template Design Workflow\n\nThe system follows a configurable workflow for creating and managing banking contract templates:\n\n1. **Contract Group Definition:** Support staff define contract groups based on different types of banking agreements.\n2. **Parameter Configuration:** Banks specify the required parameters and information fields for each group according to their business requirements and regulatory policies.\n3. **Dynamic Form Design:** Using the Form Builder and sample contract documents provided by the bank, administrators design and configure dedicated templates for each contract type, making them ready for use.\n\n### Contract Registration and Management\n\nWhen registering a new contract, bank employees select the customer and retrieve relevant information through integrations with external inquiry systems and data services. They then complete the remaining contract-specific fields and submit the agreement.\n\nThis integration-driven approach minimizes manual data entry, reduces the risk of human error, and improves overall data quality and consistency.\n\nThe platform also provides comprehensive capabilities for managing and reviewing registered agreements between banks and their customers, generating reports, and tracking contract histories and records.\n\nWhere printable templates are available, registered contract data can also be exported to **PDF, Word, and other required document formats**.\n\n### Flexible and Extensible Architecture\n\nThe system's flexible, parameter-driven architecture makes it possible to support a wide range of banking contracts, introduce new business workflows, and update form structures without requiring fundamental changes to the underlying software. This significantly reduces development and maintenance overhead while allowing the platform to adapt to evolving banking requirements.",
+      "images": [
+        "images/projects/organizingcontract/cover.jpg",
+        "images/projects/organizingcontract/p1.jpg",
+        "images/projects/organizingcontract/p2.jpg",
+        "images/projects/organizingcontract/p3.jpg"
+      ],
+      "url": "https://armanitco.ir/%d9%85%d8%ad%d8%b5%d9%88%d9%84%d8%a7%d8%aa/",
+      "technologies": [
+        {
+          "name": "ASP.NET Core (C#)",
+          "class": "dotnetcore-plain"
+        },
+        {
+          "name": "Oracle Database 21",
+          "class": "oracle-plain"
+        },
+        {
+          "name": "Form.IO",
+          "class": "code-plain"
+        },
+        {
+          "name": "Stimulsoft Report",
+          "class": "code-plain"
+        }
+      ]
+    },
+    {
+      "title": "Saderat Bank ETF",
+      "startDate": "2021 in DPK Kharazmi",
+      "description": "The **ETF Trading System** was developed to facilitate the cash-based sale of **Bank Saderat Iran shares** to individual investors during the bank's Initial Public Offering (IPO) on the **Iranian Stock Exchange**.\n\nFollowing user registration and identity verification through the **National Organization for Civil Registration** and several other external information systems, the platform enabled eligible users to purchase shares within predefined limits.\n\nThe system also included a dedicated **Branch Management Panel**, providing an in-person share allocation process for customers who were unable to access or use online services. This allowed bank branches to register and manage share allocation operations on behalf of their customers.\n\nAdditionally, the branch panel provided comprehensive reporting capabilities, enabling administrators to review and monitor completed transactions and share allocation activities.",
+      "images": [
+        "images/projects/etf/cover.jpg",
+        "images/projects/etf/p1.jpg"
+      ],
+      "url": "https://dpkharazmi.com/",
+      "technologies": [
+        {
+          "name": "Asp.net MVC",
+          "class": "dotnet-plain"
+        },
+        {
+          "name": "MS SQL Server",
+          "class": "microsoftsqlserver-plain"
+        },
+        {
+          "name": "Bootstrap",
+          "class": "bootstrap-plain"
+        }
+      ]
+    },
+    {
+      "title": "XAMT Professionals",
+      "startDate": "Since Day One",
+      "description": "I have always been passionate about digital art, particularly graphic design. My professional journey began with **logo and poster design**, gradually expanding into a broader range of visual identity services, including corporate stationery, banners, posters, catalogs, brochures, and packaging design.\n\nAs my client base grew, so did the diversity of their requirements. Alongside traditional print design, I started exploring digital graphic design, including website design and interactive electronic catalogs. I found digital design particularly exciting and eventually specialized in developing **Electronic Catalogs (CD Catalogs)**. Over the course of just two years, I designed and developed more than **10 digital catalogs and websites** for various businesses and organizations.\n\nThroughout this journey, all my creative and development work has been carried out under my personal brand, **[XAMT.Pro](https://www.behance.net/xamt)**, also known as **XAMT Professionals**. The name XAMT is formed by reversing the initials of the phrase \"Talent, Might & Art at maX\"\n\n### Selected Projects & Portfolio\n\nBelow is a selection of my graphic design and digital development projects:\n\n1. **Vina Holding:** Corporate visual identity design.\n2. **Sant-e Sepehr Isfahan:** Corporate visual identity, website, and electronic catalog design.\n3. **Ben Cosmetics:** Website and packaging design.\n4. **Artasil:** Logo, website, and packaging design.\n5. **Kavosh Company:** Corporate logo, product logos, visual identity, and outdoor advertising design.\n6. **Takado Group:** Electronic catalog design.\n7. **Sepahan Polymer:** Electronic catalog design.\n8. **Mehr Eghtesad Bank:** Electronic catalog design.\n9. **ArenaCorp:** Website design.\n10. **Alvand Sange Bahar:** Corporate visual identity design.\n11. **Sarv & Kaj Store:** Logo and website design.\n12. **NT Kala Store:** Logo design.\n13. **Khuzestan PVC Manufacturing Group:** Electronic catalog design.\n14. **Boresh Sabz Manufacturing Group:** Electronic catalog design.\n15. **Sepid Foam Manufacturing Group:** Print catalog design.\n16. **Sepahan Tabesh Manufacturing Group:** Electronic catalog design.\n17. **XAMT.Pro:** Personal brand website design and development.",
+      "images": [
+        "images/projects/xamtpro/cover.jpg",
+        "images/projects/xamtpro/vina1.jpg",
+        "images/projects/xamtpro/vina2.jpg",
+        "images/projects/xamtpro/vina3.jpg",
+        "images/projects/xamtpro/vina4.jpg",
+        "images/projects/xamtpro/sonnat1.jpg",
+        "images/projects/xamtpro/sonnat2.jpg",
+        "images/projects/xamtpro/sonnat3.jpg",
+        "images/projects/xamtpro/sonnat4.jpg",
+        "images/projects/xamtpro/ben1.jpg",
+        "images/projects/xamtpro/ben2.jpg",
+        "images/projects/xamtpro/ben3.jpg",
+        "images/projects/xamtpro/artaseal1.jpg",
+        "images/projects/xamtpro/artaseal2.jpg",
+        "images/projects/xamtpro/artaseal3.jpg",
+        "images/projects/xamtpro/kavosh1.jpg",
+        "images/projects/xamtpro/kavosh2.jpg",
+        "images/projects/xamtpro/kavosh3.jpg",
+        "images/projects/xamtpro/kavosh4.jpg",
+        "images/projects/xamtpro/kavosh5.jpg",
+        "images/projects/xamtpro/takado1.jpg",
+        "images/projects/xamtpro/takado2.jpg",
+        "images/projects/xamtpro/takado3.jpg",
+        "images/projects/xamtpro/sepahanpolymer1.jpg",
+        "images/projects/xamtpro/sepahanpolymer2.jpg",
+        "images/projects/xamtpro/sepahanpolymer3.jpg",
+        "images/projects/xamtpro/sepahanpolymer4.jpg",
+        "images/projects/xamtpro/mehrbank1.jpg",
+        "images/projects/xamtpro/mehrbank2.jpg",
+        "images/projects/xamtpro/mehrbank3.jpg",
+        "images/projects/xamtpro/arnacorp1.jpg",
+        "images/projects/xamtpro/alvandsang1.jpg",
+        "images/projects/xamtpro/savokaj1.jpg",
+        "images/projects/xamtpro/savokaj2.jpg",
+        "images/projects/xamtpro/ntkala1.jpg",
+        "images/projects/xamtpro/pcvkh1.jpg",
+        "images/projects/xamtpro/greencut1.jpg",
+        "images/projects/xamtpro/speedfoam1.jpg",
+        "images/projects/xamtpro/sepahantabesh1.jpg",
+        "images/projects/xamtpro/xamt1.jpg",
+        "images/projects/xamtpro/xamt2.jpg"
+      ],
+      "url": "https://www.behance.net/xamt",
+      "technologies": [
+        {
+          "name": "Adobe Photoshop",
+          "class": "photoshop-plain"
+        },
+        {
+          "name": "Adobe Illustrator",
+          "class": "illustrator-plain"
+        },
+        {
+          "name": "Macromedia Flash",
+          "class": "flash-plain"
+        },
+        {
+          "name": "Dreamweaver",
+          "class": "dreamweaver-plain"
+        },
+        {
+          "name": "Joomla",
+          "class": "joomla-plain"
+        },
+        {
+          "name": "WordPress",
+          "class": "wordpress-plain"
+        }
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "title": "Backend Team Lead",
+      "years": "10.2022 - Present",
+      "company": "Gapfilm",
+      "url": "https://www.gapfilm.ir/",
+      "description": "Gapfilm is one of Iran's leading streaming platforms for international movies and TV series. It streams more than 20 terabytes of content daily across Android, web, and TV platforms, and has more than 10 million active users. It is often referred to as the `Iranian Netflix`.",
+      "highlights": "**Main Responsibilities:**\n- Work with the development team to develop and maintain the core platform and streaming services\n- Develop and maintain debit payment and purchase services integrated with Faraboom and DigiPay infrastructures\n- Lead the rewriting and migration of the streaming project from Node.js to the .NET stack\n\n**Main Achievements:**\n- Designed, developed, and deployed an advertising infrastructure that integrates multiple platforms into a unified ecosystem. The Advertizer project consists of three components: Microservice API, Management API, and React.js Dashboard\n- Designed and developed a gamification system to increase mobile app user engagement\n\n**Additional Contributions:**\n- Researched, designed, and implemented a new library for working with MongoDB",
+      "mainTech": [
+        "Microsoft Visual Studio.Net",
+        "Apache Kafka",
+        "Kubernetes"
+      ],
+      "icon": "csharp-plain",
+      "technologies": [
+        "No-SQL Database",
+        "ReactJs",
+        "Apache Kafka",
+        "Docker",
+        "Kubernetes"
+      ]
+    },
+    {
+      "title": "Senior Back-End Developer",
+      "years": "09.2020 - 09.2022",
+      "company": "Export Development Bank of Iran",
+      "url": "https://armanitco.ir/",
+      "description": "Arman is a software development company that exclusively provides software solutions and services for the Export Development Bank of Iran (EDBI), an Iranian bank specializing in financial services.",
+      "highlights": "**Main Responsibilities:**\n- Architected infrastructure, frameworks, and toolsets to facilitate and secure backend API development\n- Collaborated closely with development teams to resolve technical challenges and improve development processes\n- Reviewed and refactored code across development teams using Azure DevOps to ensure cleaner, safer, and more maintainable code\n\n**Main Achievements:**\n- Designed and launched a microservices infrastructure integrating more than 15 independent applications into a coordinated ecosystem, including Security Token Service (STS), API Gateway, structured logging, and system warm-up services\n- Automated backend service availability checks by implementing a comprehensive health-check service and advanced monitoring solutions\n\n**Side Achievements:**\n- Researched, designed, and implemented a new library to support Oracle Database versions ranging from the legacy 12.1 to the latest 19c within a dedicated CQRS framework",
+      "mainTech": [
+        "Microsoft Visual Studio.Net",
+        "Oracle Database"
+      ],
+      "icon": "csharp-plain",
+      "technologies": [
+        "EntityFramework",
+        "Oracle Database",
+        "Docker",
+        "CQRS",
+        "RabbitMQ"
+      ]
+    },
+    {
+      "title": "Senior Software Developer",
+      "years": "09.2019 - 09.2020",
+      "company": "Kharazmi Data Processing",
+      "url": "https://dpkharazmi.com/",
+      "description": "Kharazmi Data Processing is a top-tier IT company based in Tehran, Iran, with more than 300 employees. The company specializes in developing financial software solutions for Bank Saderat Iran.",
+      "highlights": "**Main Responsibilities:**\n- Built a RESTful backend API using ASP.NET Core and SQL Server (EF Core) for an interbank financial trading application, handling high-volume daily transactions, concurrency challenges, and multi-level batch processing with complex financial calculations\n- Designed and developed a responsive ETF web application using ASP.NET Core MVC and Entity Framework under tight deadlines to handle thousands of requests for purchasing Bank Saderat Iran stocks\n- Led a team of two developers and four interns, enforcing mandatory code reviews and approvals while ensuring compliance with SonarQube quality standards\n\n**Main Achievements:**\n- Designed and developed **DP-SB**, a high-performance message broker from scratch to synchronize master data across Kharazmi services and applications\n- Designed DP-SB around RESTful communication standards, supporting both synchronous and asynchronous (fire-and-forget) messaging models, with messaging patterns similar to traditional message brokers such as RabbitMQ\n\n**Additional Contributions:**\n- Optimized database performance in the General Financial Accounting application by redesigning the database model to better handle large volumes of data",
+      "mainTech": [
+        "Microsoft Visual Studio.Net",
+        "Microsoft SQL Server"
+      ],
+      "icon": "csharp-plain",
+      "technologies": [
+        "SQL Database",
+        "C#",
+        "Elastic Stack (ELK)",
+        "RabbitMQ"
+      ]
+    },
+    {
+      "title": "Full-Stack Software Developer",
+      "years": "08.2017 - 08.2019",
+      "company": "AtiSun Co",
+      "url": "https://www.atisun.com/",
+      "description": "AtiSun is a software company specializing in banking software, particularly solutions for inspection and supervision.",
+      "highlights": "**Main Responsibilities:**\n- Developed full-stack web applications for detecting potential money laundering activities, processing, analyzing, and visualizing data for over 5,000 Mellat Bank customers\n- Collaborated closely with product and engineering teams to ensure systems were robust, maintainable, and easy to manage\n- Assisted with release management activities\n- Supported Agile development teams by ensuring they had the tools and resources needed to deliver their work\n- Contributed to the system design process by proposing multiple solutions for database modeling\n\n**Main Achievements:**\n- Launched a monitoring system covering more than 30 web and database servers across Mellat Bank's infrastructure\n- Automated the consumption of multiple SOAP web services by implementing advanced CLR UDFs for several systems\n\n**Additional Contributions:**\n- Performed performance tuning and developed upgrades for more than 10 model entities in the database subsystem\n- Developed the Brand Identity Guide for AtiSun",
+      "mainTech": [
+        "Microsoft Visual Studio.Net",
+        "Microsoft SQL Server"
+      ],
+      "icon": "csharp-plain",
+      "technologies": [
+        "SQL Database",
+        "C#",
+        "Stimulsoft",
+        "MVC"
+      ]
+    },
+    {
+      "title": "Database Developer",
+      "years": "11.2016 - 06.2017",
+      "company": "Umbraco",
+      "url": "https://umbraco.com/",
+      "description": "Umbraco is a software company based in Odense, Denmark, and the creator of one of the world's leading open-source .NET Content Management Systems (CMS), with more than 400,000 active installations.",
+      "highlights": "**Main Responsibilities:**\n- Collaborated with development teams and established strong working relationships with stakeholders, QA engineers, architects, and management\n- Designed and developed workflows and data flows for SSIS ETL processes to support diverse file structures and business processes\n- Performed performance tuning and optimization of ETL jobs\n\n**Main Achievements:**\n- Built and customized unique installations for each Umbraco product\n\n**Additional Contributions:**\n- Helped identify and develop new business opportunities in the Iranian market\n- Developed a new search functionality for company products using Fuzzy Logic, replacing the Full-Text Search engine\n- Developed an upgrade for Umbraco.tv, enabling clients to share ideas and tips",
+      "mainTech": [
+        "Microsoft SQL Server",
+        "Microsoft Office Excel"
+      ],
+      "icon": "microsoftsqlserver-plain",
+      "technologies": [
+        "Microsoft SQL Server",
+        "Microsoft SSIS",
+        "Redgate Toolbelt",
+        "Microsoft Office Excel"
+      ]
+    },
+    {
+      "title": "System Software Developer",
+      "years": "12.2013 - 09.2016",
+      "company": "Madnegar Agency",
+      "url": "http://www.madnegar.org/",
+      "description": "Madnegar is one of the largest advertising agencies in Isfahan, specializing in billboard advertising, media sales, and providing a comprehensive range of advertising services.",
+      "highlights": "**Main Responsibilities:**\n- Led a team of 5 developers to develop and release the final product\n- Attended client meetings to understand business objectives and gather client requirements\n\n**Main Achievements:**\n- Developed a new C# class library for SQL Server database access using the Generic Repository pattern with ADO.NET\n- Refactored and upgraded existing web application frameworks\n\n**Additional Contributions:**\n- Reduced security breaches by 50% across all company customers\n- Implemented and maintained the internal network\n- Managed and organized a large-scale data and digital art file server",
+      "mainTech": [
+        "C++",
+        "Objective C"
+      ],
+      "icon": "cplusplus-plain",
+      "technologies": [
+        "Embedded Software",
+        "Software Design",
+        "C (Programming Language)",
+        "C++"
+      ]
+    },
+    {
+      "title": "Software Engineer",
+      "years": "12.2010 - 12.2013",
+      "company": "Kavosh Software Engineering Co",
+      "url": "https://www.vinagroupco.com/",
+      "description": "Kavosh is a software development and IT services company. During my time there, I worked on various software projects, including solutions for a real estate development business specializing in multi-family residential projects and real estate market analysis.",
+      "highlights": "**Main Responsibilities:**\n- Senior Software Engineer\n\n**Main Achievements:**\n- Migrated web applications from Classic ASP to ASP.NET Web Forms\n- Designed and developed a new framework for web applications and secure authentication called **Kavosh WebApps Framework**\n- Developed multiple software solutions during the contract, including Milad Tower Contract Automation, Imam Khomeini Relief Foundation (Komite Emdad) Automation, Pedia Document Lite, and more\n\n**Additional Contributions:**\n- Organized contract management systems and internal affairs\n- Implemented CRM and HRM systems\n- Managed comprehensive database administration and migration from SQL Server to Oracle\n- Provided guidance on workstation ergonomics to prevent eye strain, repetitive strain injuries, and back pain\n- Delivered onsite and offsite training sessions",
+      "mainTech": [
+        "Microsoft Classic ASP",
+        "Microsoft .Net Framework"
+      ],
+      "icon": "visualbasic-plain",
+      "technologies": [
+        "Software Infrastructure",
+        "Software Design",
+        "Microsoft Webforms",
+        "Web Engineering",
+        "DHTML suite"
+      ]
+    },
+    {
+      "title": "IT Manager",
+      "years": "11.2006 - 11.2010",
+      "company": "Bozorgmehr Art University",
+      "description": "Non-Profit University in Isfahan, Tehran, Tajikistan and Gaz",
+      "highlights": "**Main Responsibilities:**\n- IT & Network Management\n- Advertising Consultant\n\n**Main Achievements:**\n- Promoted from IT Technician to IT Manager\n- Implemented centralized servers for managing professors, students, units, and scores\n- Designed, implemented, updated, and supported the university website and multimedia catalogue",
+      "mainTech": [
+        "IT & Network Management"
+      ],
+      "icon": "powershell-plain",
+      "technologies": [
+        "Cisco Routers",
+        "Network Administration & Security",
+        "LDAP & GPO",
+        "Hardware Troubleshooting",
+        "Squid Proxy",
+        "Photoshop & Macromedia Flash"
+      ]
+    }
+  ]
+}

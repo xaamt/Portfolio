@@ -1,0 +1,66 @@
+{
+  "name": "peyman-pro-portfolio",
+  "homepage": "https://peyman.pro/",
+  "version": "1.0.0",
+  "private": true,
+  "dependencies": {
+    "@iconify-icons/svg-spinners": "^2.0.0",
+    "@rcaferati/react-awesome-slider": "^5.0.2",
+    "@testing-library/jest-dom": "^8.0.0",
+    "@testing-library/user-event": "^7.2.1",
+    "bootstrap": "^4.5.2",
+    "react": "^18.3.1",
+    "react-bootstrap": "^1.3.0",
+    "react-dom": "^18.3.1",
+    "react-markdown": "^10.1.0",
+    "react-simple-typewriter": "^5.0.1",
+    "react-switch": "^7.1.0",
+    "react-vertical-timeline-component": "^3.3.1",
+    "remark-breaks": "^4.0.0",
+    "vazirmatn": "^33.0.3"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint .",
+    "test": "vitest"
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@iconify-icons/cib": "^2.0.0",
+    "@iconify-icons/devicon": "^2.0.24",
+    "@iconify-icons/devicon-plain": "^2.0.19",
+    "@iconify-icons/fa-brands": "^2.0.0",
+    "@iconify-icons/fa-solid": "^2.0.0",
+    "@iconify-icons/la": "^1.2.3",
+    "@iconify-icons/line-md": "^2.0.0",
+    "@iconify-icons/logos": "^2.0.8",
+    "@iconify-icons/noto-v1": "^1.2.5",
+    "@iconify-icons/simple-icons": "^2.0.11",
+    "@iconify-icons/twemoji": "^1.2.8",
+    "@iconify/react": "^6.0.4",
+    "@testing-library/react": "^16.3.3",
+    "@vitejs/plugin-react": "^6.1.0",
+    "eslint": "^10.9.1",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.5",
+    "globals": "^17.11.0",
+    "jsdom": "^29.1.1",
+    "sass": "^1.42.1",
+    "vite": "^8.2.2",
+    "vitest": "^5.1.2"
+  }
+}
