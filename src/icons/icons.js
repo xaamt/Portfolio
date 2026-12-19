@@ -21,6 +21,7 @@ import behance from '@iconify-icons/devicon/behance';
 import linkedin from '@iconify-icons/devicon/linkedin';
 import instagram from '@iconify-icons/simple-icons/instagram';
 import twitter from '@iconify-icons/devicon/twitter';
+import facebook from '@iconify-icons/devicon/facebook';
 import downloadingLoop from '@iconify-icons/line-md/downloading-loop';
 
 // Skills
@@ -89,6 +90,7 @@ const icons = {
     'linkedin': linkedin,
     'behance': behance,
     'twitter': twitter,
+    'facebook': facebook,
     'externalLink': externalLink,
 
     'rabbitmq-plain': rabbitmqPlain,

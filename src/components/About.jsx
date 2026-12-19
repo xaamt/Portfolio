@@ -96,19 +96,23 @@ const About = ({ sectionName = "", isRtl = false, resumeBasicInfo = {}, resumeAd
                 <img height="200px" src={advanceInfoPic} alt="XAMT.Pro personal brand logo" loading="lazy" />
 
                 <a href="https://www.behance.net/xamt" title="View Behance Profile" aria-label="View Behance Profile" target="_blank" rel="noopener noreferrer">
-                  <AppIcon name="behance" className="about-icon about-icon-link" />
+                  <AppIcon name="behance" className="about-icon-small about-icon-link" />
                 </a>
 
                 <a href="https://www.linkedin.com/company/xamt-professionals" title="View Linkedin Company Profile" aria-label="View LinkedIn Company Profile" target="_blank" rel="noopener noreferrer">
-                  <AppIcon name="linkedin" className="about-icon about-icon-link" />
+                  <AppIcon name="linkedin" className="about-icon-small about-icon-link" />
                 </a>
 
                 <a href="https://www.instagram.com/xamt.pro/" title="View Instagram Profile" aria-label="View Instagram Profile" target="_blank" rel="noopener noreferrer">
-                  <AppIcon name="instagram" className="about-icon about-icon-link" style={{ color: "red" }} />
+                  <AppIcon name="instagram" className="about-icon-small about-icon-link" style={{ color: "red" }} />
                 </a>
 
                 <a href="https://x.com/xamt_pro" title="View Twitter Profile" aria-label="View X (Twitter) Profile" target="_blank" rel="noopener noreferrer">
-                  <AppIcon name="twitter" className="about-icon about-icon-link" />
+                  <AppIcon name="twitter" className="about-icon-small about-icon-link" />
+                </a>
+
+                <a href="https://www.facebook.com/xamt.pro" title="View Facebook Profile" aria-label="View Facebook Profile" target="_blank" rel="noopener noreferrer">
+                  <AppIcon name="facebook" className="about-icon-small about-icon-link" />
                 </a>
               </span>
             </div>
