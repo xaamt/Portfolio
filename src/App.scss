@@ -127,7 +127,7 @@ header {
 
 .about-icon {
 	font-size: 400%;
-	margin: 9% 5% 0 5%
+	margin: 9% 5% 0 5%;
 }
 
 .about-icon-small {
@@ -429,6 +429,37 @@ header h1 {
 	font-weight: 400 !important;
 }
 
+
+.experience-content {
+	display: flex;
+	align-items: center;
+}
+
+.experience-info {
+	flex: 1;
+}
+
+.experience-company-logo {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.experience-company-logo img {
+	width: 100%;
+	max-width: 100px;
+	max-height: 100px;
+	object-fit: contain;
+}
+
+/* Mobile */
+@media (max-width: 576px) {
+	.experience-company-logo img {
+		max-width: 65px;
+		max-height: 65px;
+	}
+}
+
 .read-more-button {
 	display: flex;
 	align-items: center;
@@ -667,6 +698,12 @@ footer a:focus {
 	color: var(--color-footer-link-hover);
 }
 
+.footer-description {
+	color: var(--color-secondary-text);
+	white-space: pre;
+	font-size: smaller;
+}
+
 .social-links {
 	margin-top: 30px;
 	font-size: 22px;
@@ -850,7 +887,13 @@ body[data-theme="dark"] {
 			background: var(--color-about-card-background);
 			color: var(--color-about-card-text);
 		}
+
+		.about-icon,
+		.about-icon-small {
+			filter: grayscale(1) brightness(0) invert(1);
+		}
 	}
+
 
 	#portfolio {
 		.section-title {

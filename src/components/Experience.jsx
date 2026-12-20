@@ -35,6 +35,42 @@ const Experience = ({ sectionName = "", isRtl = false, resumeExperience = [] }) 
         icon={<AppIcon name={workItem.icon} className="experience-icon" />}
         key={i}
       >
+        <div className={"pl-2 pr-2 " + (isRtl ? "rtl" : "ltr")} dir={isRtl ? "rtl" : "ltr"}>
+
+          <div className="row experience-content">
+            <div className="col-12 vertical-timeline-element-tech" dir="ltr">{tech}</div>
+            {/* Main Content */}
+            <div className="col-md-9 col-8 experience-info">
+
+              <h3 className="vertical-timeline-element-title">{workItem.title}</h3>
+              <h4 className="vertical-timeline-element-subtitle">{workItem.company}
+                {workItem.url && (
+                  <a href={workItem.url} target="_blank" rel="noopener noreferrer" className="link-href" aria-label={`Visit ${workItem.company} website`}>
+                    <AppIcon name="externalLink" style={{ marginLeft: "10px" }} />
+                  </a>
+                )}
+              </h4>
+              <span className="experience-description">{workItem.description}</span>
+            </div>
+
+            {/* Company Logo */}
+            <div className="col-md-3 col-4 experience-company-logo">
+              {workItem.logo && (
+                <img
+                  src={workItem.logo}
+                  alt={`${workItem.company} logo`}
+                  loading="lazy"
+                />
+              )}
+            </div>
+
+          </div>
+
+          <ExpandableMarkdown content={workItem.highlights} maxLength={120} isRtl={isRtl} />
+          <div className="experience-tags" dir="ltr">{tags}</div>
+
+        </div>
+        {/*
         <div className={(isRtl ? "rtl" : "ltr")} dir={isRtl ? "rtl" : "ltr"}>
           <div className="vertical-timeline-element-tech">{tech}</div>
           <h3 className="vertical-timeline-element-title">{workItem.title}</h3>
@@ -59,6 +95,7 @@ const Experience = ({ sectionName = "", isRtl = false, resumeExperience = [] }) 
           />
           <div className="experience-tags">{tags}</div>
         </div>
+        */}
       </VerticalTimelineElement>
     );
   });

@@ -11,12 +11,61 @@
     "image": "about/myProfile.jpg",
     "description": "I’m a **Full-Stack Software Engineer** with over **15 years of experience** designing, developing, and deploying software products and enterprise applications. Throughout my career, I’ve worked across various domains, including **banking, fintech, and data-intensive platforms**, building complex, scalable, and high-traffic systems.\n\n---\n\nI hold a **Bachelor’s degree and a Master’s degree in Software Engineering**, with a primary focus on **backend engineering and software architecture**. I have extensive experience with the Microsoft ecosystem, particularly `C-Sharp` and `Microsoft SQL Server`. I also work with `React.js` and modern **frontend technologies**, allowing me to contribute across the entire application stack.\n\nThroughout my professional career, I’ve had the opportunity to work with major banking institutions, including **Bank Saderat, Bank Mellat, Bank Iran Zamin, and Export Development Bank of Iran**. I’ve also contributed to designing and implementing **distributed architectures and high-traffic systems**, as well as solutions that demand high levels of **security, reliability, and scalability**.\n\nMy areas of expertise include **designing and developing backend frameworks, establishing project standards, streamlining development processes, and optimizing software performance**. I also have experience **leading backend development teams** and contributing to technical decision-making.\n\nI believe in **pragmatic software engineering, clean architecture, test-driven development (TDD), and continuous improvement**. I value engineering solutions that balance software quality with **performance, security, maintainability, and user experience**.\n\n---\n\nFor me, software engineering goes beyond writing code. From **requirements analysis and architecture design to implementation, deployment, and maintenance**, I enjoy building reliable, maintainable, and scalable products that address real business needs.",
     "downloadTitle": "Download Resume",
-    "url": "download/karim_peyman_resume_en.pdf"
+    "url": "download/karim_peyman_resume_en.pdf",
+    "top_skills": [
+      {
+        "name": ".Net Core",
+        "url": "",
+        "class": "dotnetIcon"
+      },
+      {
+        "name": "SQL Server",
+        "url": "",
+        "class": "sqlIcon"
+      },
+      {
+        "name": "React",
+        "url": "",
+        "class": "reactIcon"
+      }
+    ]
   },
   "advance_info": {
     "header": "XAMT.Pro is my brand",
     "image": "about/xamtProfile.jpg",
-    "description": "Since the beginning of my professional journey in digital art and design, I have been building and developing my personal brand, **XAMT**.\n\nThe full name of the brand is **XAMT Professionals** or **XAMT.Pro**. The name XAMT is formed by reversing the initials of the phrase \"Talent, Might & Art at maX\"\n\nYou may have come across some of my work under this logo or brand name on platforms such as **Dribbble** and **Behance**. My older websites and social media profiles are also associated with the same identity."
+    "description": "Since the beginning of my professional journey in digital art and design, I have been building and developing my personal brand, **XAMT**.\n\nThe full name of the brand is **XAMT Professionals** or **XAMT.Pro**. The name XAMT is formed by reversing the initials of the phrase \"Talent, Might & Art at maX\"\n\nYou may have come across some of my work under this logo or brand name on platforms such as **Dribbble** and **Behance**. My older websites and social media profiles are also associated with the same identity.",
+    "top_links": [
+      {
+        "name": "Behance",
+        "url": "https://www.behance.net/xamt",
+        "class": "behance",
+        "color": "#1769FF"
+      },
+      {
+        "name": "LinkedIn",
+        "url": "https://www.linkedin.com/company/xamt-professionals",
+        "class": "linkedin",
+        "color": "#0A66C2"
+      },
+      {
+        "name": "Instagram",
+        "url": "https://www.instagram.com/xamt.pro/",
+        "class": "instagram",
+        "color": "#E4405F"
+      },
+      {
+        "name": "X (Twitter)",
+        "url": "https://x.com/xamt_pro",
+        "class": "twitter",
+        "color": "#000000"
+      },
+      {
+        "name": "Facebook",
+        "url": "https://www.facebook.com/xamt.pro",
+        "class": "facebook",
+        "color": "#0866FF"
+      }
+    ]
   },
   "projects": [
     {
@@ -378,6 +427,7 @@
       "years": "10.2022 - Present",
       "company": "Gapfilm",
       "url": "https://www.gapfilm.ir/",
+      "logo": "/images/experience/gapfilm.png",
       "description": "Gapfilm is one of Iran's leading streaming platforms for international movies and TV series. It streams more than 20 terabytes of content daily across Android, web, and TV platforms, and has more than 10 million active users. It is often referred to as the `Iranian Netflix`.",
       "highlights": "**Main Responsibilities:**\n- Work with the development team to develop and maintain the core platform and streaming services\n- Develop and maintain debit payment and purchase services integrated with Faraboom and DigiPay infrastructures\n- Lead the rewriting and migration of the streaming project from Node.js to the .NET stack\n\n**Main Achievements:**\n- Designed, developed, and deployed an advertising infrastructure that integrates multiple platforms into a unified ecosystem. The Advertizer project consists of three components: Microservice API, Management API, and React.js Dashboard\n- Designed and developed a gamification system to increase mobile app user engagement\n\n**Additional Contributions:**\n- Researched, designed, and implemented a new library for working with MongoDB",
       "mainTech": [
@@ -399,6 +449,7 @@
       "years": "09.2020 - 09.2022",
       "company": "Export Development Bank of Iran",
       "url": "https://armanitco.ir/",
+      "logo": "/images/experience/arman.png",
       "description": "Arman is a software development company that exclusively provides software solutions and services for the Export Development Bank of Iran (EDBI), an Iranian bank specializing in financial services.",
       "highlights": "**Main Responsibilities:**\n- Architected infrastructure, frameworks, and toolsets to facilitate and secure backend API development\n- Collaborated closely with development teams to resolve technical challenges and improve development processes\n- Reviewed and refactored code across development teams using Azure DevOps to ensure cleaner, safer, and more maintainable code\n\n**Main Achievements:**\n- Designed and launched a microservices infrastructure integrating more than 15 independent applications into a coordinated ecosystem, including Security Token Service (STS), API Gateway, structured logging, and system warm-up services\n- Automated backend service availability checks by implementing a comprehensive health-check service and advanced monitoring solutions\n\n**Side Achievements:**\n- Researched, designed, and implemented a new library to support Oracle Database versions ranging from the legacy 12.1 to the latest 19c within a dedicated CQRS framework",
       "mainTech": [
@@ -419,6 +470,7 @@
       "years": "09.2019 - 09.2020",
       "company": "Kharazmi Data Processing",
       "url": "https://dpkharazmi.com/",
+      "logo": "/images/experience/kharazmi.png",
       "description": "Kharazmi Data Processing is a top-tier IT company based in Tehran, Iran, with more than 300 employees. The company specializes in developing financial software solutions for Bank Saderat Iran.",
       "highlights": "**Main Responsibilities:**\n- Built a RESTful backend API using ASP.NET Core and SQL Server (EF Core) for an interbank financial trading application, handling high-volume daily transactions, concurrency challenges, and multi-level batch processing with complex financial calculations\n- Designed and developed a responsive ETF web application using ASP.NET Core MVC and Entity Framework under tight deadlines to handle thousands of requests for purchasing Bank Saderat Iran stocks\n- Led a team of two developers and four interns, enforcing mandatory code reviews and approvals while ensuring compliance with SonarQube quality standards\n\n**Main Achievements:**\n- Designed and developed **DP-SB**, a high-performance message broker from scratch to synchronize master data across Kharazmi services and applications\n- Designed DP-SB around RESTful communication standards, supporting both synchronous and asynchronous (fire-and-forget) messaging models, with messaging patterns similar to traditional message brokers such as RabbitMQ\n\n**Additional Contributions:**\n- Optimized database performance in the General Financial Accounting application by redesigning the database model to better handle large volumes of data",
       "mainTech": [
@@ -438,6 +490,7 @@
       "years": "08.2017 - 08.2019",
       "company": "AtiSun Co",
       "url": "https://www.atisun.com/",
+      "logo": "/images/experience/atisun.png",
       "description": "AtiSun is a software company specializing in banking software, particularly solutions for inspection and supervision.",
       "highlights": "**Main Responsibilities:**\n- Developed full-stack web applications for detecting potential money laundering activities, processing, analyzing, and visualizing data for over 5,000 Mellat Bank customers\n- Collaborated closely with product and engineering teams to ensure systems were robust, maintainable, and easy to manage\n- Assisted with release management activities\n- Supported Agile development teams by ensuring they had the tools and resources needed to deliver their work\n- Contributed to the system design process by proposing multiple solutions for database modeling\n\n**Main Achievements:**\n- Launched a monitoring system covering more than 30 web and database servers across Mellat Bank's infrastructure\n- Automated the consumption of multiple SOAP web services by implementing advanced CLR UDFs for several systems\n\n**Additional Contributions:**\n- Performed performance tuning and developed upgrades for more than 10 model entities in the database subsystem\n- Developed the Brand Identity Guide for AtiSun",
       "mainTech": [
@@ -457,6 +510,7 @@
       "years": "11.2016 - 06.2017",
       "company": "Umbraco",
       "url": "https://umbraco.com/",
+      "logo": "/images/experience/umbraco.png",
       "description": "Umbraco is a software company based in Odense, Denmark, and the creator of one of the world's leading open-source .NET Content Management Systems (CMS), with more than 400,000 active installations.",
       "highlights": "**Main Responsibilities:**\n- Collaborated with development teams and established strong working relationships with stakeholders, QA engineers, architects, and management\n- Designed and developed workflows and data flows for SSIS ETL processes to support diverse file structures and business processes\n- Performed performance tuning and optimization of ETL jobs\n\n**Main Achievements:**\n- Built and customized unique installations for each Umbraco product\n\n**Additional Contributions:**\n- Helped identify and develop new business opportunities in the Iranian market\n- Developed a new search functionality for company products using Fuzzy Logic, replacing the Full-Text Search engine\n- Developed an upgrade for Umbraco.tv, enabling clients to share ideas and tips",
       "mainTech": [
@@ -475,7 +529,8 @@
       "title": "System Software Developer",
       "years": "12.2013 - 09.2016",
       "company": "Madnegar Agency",
-      "url": "http://www.madnegar.org/",
+      "url": "http://www.madnegar.com/",
+      "logo": "/images/experience/madnegar.png",
       "description": "Madnegar is one of the largest advertising agencies in Isfahan, specializing in billboard advertising, media sales, and providing a comprehensive range of advertising services.",
       "highlights": "**Main Responsibilities:**\n- Led a team of 5 developers to develop and release the final product\n- Attended client meetings to understand business objectives and gather client requirements\n\n**Main Achievements:**\n- Developed a new C# class library for SQL Server database access using the Generic Repository pattern with ADO.NET\n- Refactored and upgraded existing web application frameworks\n\n**Additional Contributions:**\n- Reduced security breaches by 50% across all company customers\n- Implemented and maintained the internal network\n- Managed and organized a large-scale data and digital art file server",
       "mainTech": [
@@ -495,6 +550,7 @@
       "years": "12.2010 - 12.2013",
       "company": "Kavosh Software Engineering Co",
       "url": "https://www.vinagroupco.com/",
+      "logo": "/images/experience/kavosh.png",
       "description": "Kavosh is a software development and IT services company. During my time there, I worked on various software projects, including solutions for a real estate development business specializing in multi-family residential projects and real estate market analysis.",
       "highlights": "**Main Responsibilities:**\n- Senior Software Engineer\n\n**Main Achievements:**\n- Migrated web applications from Classic ASP to ASP.NET Web Forms\n- Designed and developed a new framework for web applications and secure authentication called **Kavosh WebApps Framework**\n- Developed multiple software solutions during the contract, including Milad Tower Contract Automation, Imam Khomeini Relief Foundation (Komite Emdad) Automation, Pedia Document Lite, and more\n\n**Additional Contributions:**\n- Organized contract management systems and internal affairs\n- Implemented CRM and HRM systems\n- Managed comprehensive database administration and migration from SQL Server to Oracle\n- Provided guidance on workstation ergonomics to prevent eye strain, repetitive strain injuries, and back pain\n- Delivered onsite and offsite training sessions",
       "mainTech": [
@@ -514,6 +570,7 @@
       "title": "IT Manager",
       "years": "11.2006 - 11.2010",
       "company": "Bozorgmehr Art University",
+      "logo": "/images/experience/bozorgmehr.png",
       "description": "Non-Profit University in Isfahan, Tehran, Tajikistan and Gaz",
       "highlights": "**Main Responsibilities:**\n- IT & Network Management\n- Advertising Consultant\n\n**Main Achievements:**\n- Promoted from IT Technician to IT Manager\n- Implemented centralized servers for managing professors, students, units, and scores\n- Designed, implemented, updated, and supported the university website and multimedia catalogue",
       "mainTech": [
@@ -529,5 +586,6 @@
         "Photoshop & Macromedia Flash"
       ]
     }
-  ]
+  ],
+  "copyright_description": "Copyright 2006-2026 © Peyman | All Rights Reserved."
 }

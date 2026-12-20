@@ -1,7 +1,9 @@
 import PropTypes from "prop-types";
 import AppIcon from '../icons'
 
-const Footer = ({ sharedBasicInfo = { name: "", social: [], } }) => {
+const Footer = ({ isRtl = false, copyrightDescription = "", sharedBasicInfo = { name: "", social: [], } }) => {
+
+  const version = import.meta.env.VITE_APP_VERSION || "0.0.0";
 
   const networks = sharedBasicInfo?.social?.map((network) => {
     const isDirectAction = network.url?.startsWith("mailto:") || network.url?.startsWith("tel:");
@@ -30,11 +32,13 @@ const Footer = ({ sharedBasicInfo = { name: "", social: [], } }) => {
 
         <div className="social-links">{networks}</div>
 
-        <div className="copyright py-4 text-center">
+        <div className="copyright py-4 text-center" dir={isRtl ? "rtl" : "ltr"}>
           <div className="container">
             <small>
-              Copyright © 2006 - 2026 {"  "}
-              {sharedBasicInfo ? sharedBasicInfo.name : "???"}
+              {copyrightDescription}
+            </small>
+            <small className="footer-description">
+              {`   [ Version: ${version} ]`}
             </small>
           </div>
         </div>
@@ -53,6 +57,10 @@ Footer.propTypes = {
         class: PropTypes.string,
       })
     ),
+
+    isRtl: PropTypes.bool,
+
+    copyrightDescription: PropTypes.string,
   }),
 };
 

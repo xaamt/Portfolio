@@ -71,7 +71,7 @@ const App = () => {
           <Experience sectionName={resumeData.section_name.experience} isRtl={isRtl} resumeExperience={resumeData.experience} />
         </main>
 
-        <Footer sharedBasicInfo={sharedData.basic_info} />
+        <Footer sharedBasicInfo={sharedData.basic_info} isRtl={isRtl} copyrightDescription={resumeData.copyright_description} />
       </div>
     </>
   );

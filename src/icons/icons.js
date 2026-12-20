@@ -17,11 +17,11 @@ import reactIcon from '@iconify-icons/devicon/react';
 import yellowCircle from '@iconify-icons/twemoji/yellow-circle';
 import redCircle from '@iconify-icons/twemoji/red-circle';
 import greenCircle from '@iconify-icons/twemoji/green-circle';
-import behance from '@iconify-icons/devicon/behance';
-import linkedin from '@iconify-icons/devicon/linkedin';
+import behance from '@iconify-icons/devicon-plain/behance';
+import linkedin from '@iconify-icons/devicon-plain/linkedin';
 import instagram from '@iconify-icons/simple-icons/instagram';
-import twitter from '@iconify-icons/devicon/twitter';
-import facebook from '@iconify-icons/devicon/facebook';
+import twitter from '@iconify-icons/simple-icons/x';
+import facebook from '@iconify-icons/devicon-plain/facebook';
 import downloadingLoop from '@iconify-icons/line-md/downloading-loop';
 
 // Skills
