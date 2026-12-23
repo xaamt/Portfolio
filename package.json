@@ -1,7 +1,7 @@
 {
   "name": "peyman-pro-portfolio",
   "homepage": "https://peyman.pro/",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "private": true,
   "dependencies": {
     "@iconify-icons/svg-spinners": "^2.0.0",

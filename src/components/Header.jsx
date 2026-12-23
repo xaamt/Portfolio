@@ -15,56 +15,24 @@ const Header = ({ sharedBasicInfo = {}, setTheme }) => {
   };
 
   return (
-    <header id="home" style={{ height: "calc(100vh - 140px)", display: "block" }}>
-      <div className="row aligner" style={{ height: "100%" }}>
+    <header id="home" className="home-header">
+      <div className="home-header-content">
         <div className="col-md-12">
           <div>
-            <img
-              src={data.checked ? iconDark : iconLight}
-              alt="Peyman.Pro logo"
-              className="header-icon"
-            />
+            <img src={data.checked ? iconDark : iconLight} alt="Peyman.Pro logo" className="header-icon" />
             <br />
             <h1 className="mb-0" aria-label={sharedBasicInfo?.name || "Peyman.Pro"}>
               <Typewriter words={[sharedBasicInfo?.name || ""]} />
             </h1>
             <div className="title-container">
               <div className="title-styles">
-                <Typewriter
-                  words={sharedBasicInfo?.titles || []}
-                  loop={50}
-                  cursor
-                  cursorStyle="_"
-                  typeSpeed={70}
-                  deleteSpeed={50}
-                  delaySpeed={1000}
-                />
+                <Typewriter words={sharedBasicInfo?.titles || []} loop={50} cursor cursorStyle="_" typeSpeed={70} deleteSpeed={50} delaySpeed={1000} />
               </div>
             </div>
-            <Switch
-              checked={data.checked}
-              onChange={onThemeSwitchChange}
-              offColor="#baaa80"
-              onColor="#353535"
-              className="react-switch mx-auto"
-              width={90}
-              height={40}
+            <Switch id="icon-switch" checked={data.checked} onChange={onThemeSwitchChange} offColor="#baaa80" onColor="#353535" className="react-switch mx-auto" width={90} height={40}
               aria-label="Toggle dark mode"
-              uncheckedIcon={
-                <AppIcon
-                  name="moon-rising"
-                  className="iconify header-switch-moon"
-                  data-inline="false"
-                />
-              }
-              checkedIcon={
-                <AppIcon
-                  name="sun-rising"
-                  className="iconify header-switch-sun"
-                  data-inline="false"
-                />
-              }
-              id="icon-switch"
+              uncheckedIcon={<AppIcon name="moon-rising" className="iconify header-switch-moon" data-inline="false" />}
+              checkedIcon={<AppIcon name="sun-rising" className="iconify header-switch-sun" data-inline="false" />}
             />
           </div>
         </div>

@@ -70,6 +70,25 @@ pre>code {
 	text-transform: uppercase;
 }
 
+.home-header {
+	min-height: calc(100vh - 140px);
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 30px 15px;
+	box-sizing: border-box;
+}
+
+.home-header-content {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	gap: 15px;
+	text-align: center;
+}
+
 .header-icon {
 	width: 250px;
 }
